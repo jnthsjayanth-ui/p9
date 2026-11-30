@@ -1,6 +1,0 @@
-edit1edit2
-
-remote changes
-
-Local changes
-LOcal commit
